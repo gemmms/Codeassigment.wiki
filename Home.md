@@ -1,1 +1,2 @@
-Welcome to the Codeassigment wiki!
+Welcome to the wiki! Here you will learn in more detail the course of the investigation project of MIBOM, which, as explained before, is an excellent purpose for treating continued bone fractures. 
+This wiki is organized for you to find what interests you the most and on the right you will find the index of the several items. 
